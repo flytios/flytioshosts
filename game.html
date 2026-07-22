@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Test Game ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            padding: 20px;
+            color: #fff;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(12px);
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        h1 {
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+        .question {
+            font-size: 18px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .btn {
+            background-color: #fff;
+            color: #833ab4;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            margin: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: #fd1d1d;
+            color: #fff;
+        }
+        #result {
+            font-size: 18px;
+            margin-top: 20px;
+            font-weight: bold;
+            color: #fff;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #fff;
+            text-decoration: underline;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>🎮 Love & Sorry Mini-Game 💖</h1>
+        
+        <div class="question">Kya tumne mujhe maaf kar diya aur ab gussa khatam? 😊</div>
+        
+        <button class="button btn" onclick="sayYes()">Haan, Maaf Kiya! 🥰</button>
+        <button class="button btn" onclick="sayNo()">Nahi, abhi bhi gussa hu! 😤</button>
+
+        <div id="result"></div>
+
+        <br>
+        <a href="love.html" class="back-link">⬅ Wapas Love Page par jayein</a>
+    </div>
+
+    <script>
+        function sayYes() {
+            document.getElementById("result").innerHTML = "Yayyy! 🎉 Tumne mujhe maaf kar diya! I love you so much meri jaan! Ab hamesha haste rehna! ❤️🥰";
+        }
+
+        function sayNo() {
+            document.getElementById("result").innerHTML = "Arey aise kaise?! 🥺 Main aur manauga jab tak tumhara gussa thanda nahi hota! I Love You! 💖";
+        }
+    </script>
+
+</body>
+</html>
